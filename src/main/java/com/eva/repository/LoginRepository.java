@@ -1,8 +1,8 @@
-package com.gerproduto.repository;
+package com.eva.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.gerproduto.entities.Login;
+import com.eva.entities.Login;
 
 public interface LoginRepository extends JpaRepository<Login, Long>{
 	

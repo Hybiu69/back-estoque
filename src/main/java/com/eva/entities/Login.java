@@ -1,10 +1,11 @@
-package com.gerproduto.entities;
+package com.eva.entities;
+
+import java.time.LocalDate;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -14,16 +15,14 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Estoque {
-
+public class Login {
+	
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private Long idEstoque;
-	private String localizacao;
-	private int quantidade;
+	private Long id;
+	private String name;
+	private String password;
+	private String username;
 	
-	@ManyToOne
-	@JoinColumn(name = "id_produto")
-	private Produto produto;
-}
 
+}
